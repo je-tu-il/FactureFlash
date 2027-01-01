@@ -1,0 +1,15 @@
+{
+  "appId": "com.jetuil.factureflash",
+  "appName": "FactureFlash",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#0F172A"
+  },
+  "android": {
+    "backgroundColor": "#0F172A"
+  }
+}
